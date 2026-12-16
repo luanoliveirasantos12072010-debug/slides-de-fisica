@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Última oferta · Planos de Aula de Física por série</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800;900&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--t:#0E7C86;--td:#0A5961;--o:#EA6A12;--p:#5B3FD1;--g:#16A34A;--gd:#15803D;--ink:#14212b;--mut:#5b6b75;--bg:#F4F8FB}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Nunito,system-ui,sans-serif;color:var(--ink);background:#fff;line-height:1.5}
+h1,h2,h3,.pop{font-family:Poppins,sans-serif}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+.bar{background:linear-gradient(90deg,#B42318,#E5484D);color:#fff;text-align:center;font-weight:800;font-size:15px;padding:11px 14px}
+.bar b{background:#fff;color:#B42318;border-radius:6px;padding:1px 8px;margin-left:6px}
+.steps{display:flex;justify-content:center;gap:8px;padding:16px 0 6px;font-size:13px;font-weight:700;color:var(--mut);flex-wrap:wrap}
+.steps span{background:var(--bg);border-radius:30px;padding:5px 12px}.steps .ok{background:#DCFCE7;color:var(--gd)}.steps .now{background:#FEF3C7;color:#92400E}
+.hero{padding:22px 0 40px;text-align:center}
+.kick{display:inline-block;background:#FEF3C7;color:#92400E;font-weight:800;font-size:13px;border-radius:30px;padding:6px 16px;margin-bottom:14px;letter-spacing:.3px}
+.hero h1{font-size:clamp(28px,5vw,50px);line-height:1.08;font-weight:900;max-width:880px;margin:0 auto 14px}
+.hero h1 em{font-style:normal;background:linear-gradient(90deg,var(--t),var(--p));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p.lead{font-size:clamp(16px,2.3vw,20px);color:var(--mut);max-width:740px;margin:0 auto 26px}
+.stack{position:relative;height:clamp(300px,52vw,500px);max-width:760px;margin:0 auto 26px}
+.stack img{position:absolute;width:clamp(170px,30vw,300px);border-radius:10px;box-shadow:0 22px 50px rgba(20,33,43,.25);background:#fff}
+.stack .a{left:2%;top:9%;transform:rotate(-8deg)}.stack .b{left:50%;top:0;transform:translateX(-50%);z-index:3}.stack .c{right:2%;top:9%;transform:rotate(8deg)}
+.badge120{position:absolute;z-index:4;right:16%;bottom:6%;background:var(--o);color:#fff;border-radius:50%;width:clamp(92px,15vw,130px);height:clamp(92px,15vw,130px);display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:Poppins;font-weight:900;font-size:clamp(28px,5vw,42px);line-height:1;box-shadow:0 12px 30px rgba(234,106,18,.45);transform:rotate(-10deg)}
+.badge120 small{font-size:clamp(11px,1.7vw,14px);font-weight:700}
+.cta{display:block;width:100%;max-width:560px;margin:0 auto;background:var(--g);color:#fff;text-decoration:none;text-align:center;font-family:Poppins;font-weight:800;font-size:clamp(17px,2.6vw,21px);padding:20px 22px;border-radius:16px;box-shadow:0 8px 0 var(--gd),0 16px 34px rgba(22,163,74,.35);transition:transform .1s}
+.cta:hover{transform:translateY(2px)}.cta small{display:block;font-family:Nunito;font-weight:700;font-size:13px;opacity:.92;margin-top:3px}
+.no{display:block;text-align:center;margin:20px auto 0;color:var(--mut);font-size:14px;text-decoration:underline;max-width:520px}
+.sec{padding:54px 0}.sec.alt{background:var(--bg)}
+.sec h2{font-size:clamp(24px,3.6vw,36px);font-weight:800;text-align:center;line-height:1.15;margin-bottom:10px}
+.sec h2 span{color:var(--o)}.sec .sub{text-align:center;color:var(--mut);font-size:17px;max-width:700px;margin:0 auto 30px}
+.pain{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+.pain div{background:#fff;border-radius:14px;padding:18px;border:1px solid #e6edf2;font-weight:700;display:flex;gap:10px;align-items:flex-start}
+.pain i{font-style:normal;font-size:22px}
+.feat{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
+.feat div{background:#fff;border-radius:16px;padding:20px;border:1px solid #e6edf2;box-shadow:0 6px 18px rgba(20,33,43,.05)}
+.feat h3{font-size:17px;margin:8px 0 4px}.feat p{color:var(--mut);font-size:15px}.feat .ic{font-size:28px}
+.look{display:grid;grid-template-columns:1.05fr 1fr;gap:32px;align-items:center}
+.look img{width:100%;border-radius:12px;box-shadow:0 24px 60px rgba(20,33,43,.22)}
+.look ol{list-style:none;counter-reset:s}.look li{counter-increment:s;display:flex;gap:12px;margin-bottom:14px;font-size:16px}
+.look li:before{content:counter(s);flex:none;width:30px;height:30px;border-radius:50%;background:var(--t);color:#fff;font-family:Poppins;font-weight:800;display:flex;align-items:center;justify-content:center}
+.look li b{font-family:Poppins}
+.series{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
+.serie{border-radius:18px;overflow:hidden;background:#fff;border:1px solid #e6edf2;box-shadow:0 8px 24px rgba(20,33,43,.07)}
+.serie .hd{padding:18px 20px;color:#fff}.serie .hd b{font-family:Poppins;font-size:30px;font-weight:900;display:block;line-height:1}.serie .hd span{font-weight:700;opacity:.95}
+.serie ul{list-style:none;padding:14px 20px 18px}.serie li{padding:6px 0;border-bottom:1px solid #eef2f5;font-size:15px;font-weight:600}.serie li:last-child{border:0}
+.gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.gal figure{background:#fff;border-radius:14px;padding:10px;box-shadow:0 10px 26px rgba(20,33,43,.1)}.gal img{width:100%;border-radius:8px;display:block}
+.gal figcaption{text-align:center;font-weight:800;font-size:14px;margin-top:8px;color:var(--td)}
+.price{max-width:620px;margin:0 auto;background:#fff;border-radius:24px;border:3px solid var(--g);padding:30px 26px;text-align:center;box-shadow:0 20px 50px rgba(22,163,74,.18);position:relative}
+.price .tag{position:absolute;top:-16px;left:50%;transform:translateX(-50%);background:var(--o);color:#fff;font-family:Poppins;font-weight:800;font-size:13px;border-radius:30px;padding:6px 16px;white-space:nowrap}
+.price ul{list-style:none;text-align:left;margin:10px 0 18px}.price li{padding:7px 0;border-bottom:1px dashed #e2e8ee;font-weight:700}.price li:before{content:'✅ '}
+.price .de{color:#94a3ad;text-decoration:line-through;font-size:20px;font-weight:700}
+.price .por{font-family:Poppins;font-weight:900;font-size:clamp(46px,8vw,64px);color:var(--g);line-height:1}
+.price .por small{font-size:22px}
+.price .obs{color:var(--mut);font-size:14px;margin:6px 0 18px}
+.timer{display:inline-flex;gap:8px;align-items:center;background:#FEF2F2;color:#B42318;font-weight:800;border-radius:10px;padding:8px 14px;margin-bottom:16px;font-size:15px}
+.guar{display:flex;gap:18px;align-items:center;max-width:720px;margin:0 auto;background:#fff;border-radius:18px;padding:22px;border:1px solid #e6edf2}
+.guar .seal{flex:none;width:92px;height:92px;border-radius:50%;background:linear-gradient(140deg,#F59E0B,#EA6A12);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:Poppins;font-weight:900;font-size:30px;line-height:1}
+.guar .seal small{font-size:11px;font-weight:700}
+.faq{max-width:760px;margin:0 auto}.faq details{background:#fff;border-radius:12px;padding:16px 18px;margin-bottom:10px;border:1px solid #e6edf2}
+.faq summary{font-family:Poppins;font-weight:700;cursor:pointer}.faq p{color:var(--mut);margin-top:8px}
+footer{text-align:center;color:#94a3ad;font-size:13px;padding:26px 0 40px}
+@media(max-width:760px){.look{grid-template-columns:1fr}.guar{flex-direction:column;text-align:center}}
+.pick{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:18px;margin-top:8px}
+.pick .serie{display:flex;flex-direction:column}.pick ul{flex:1}
+.pick .cta{border-radius:12px;font-size:16px;padding:15px 14px;margin:0 16px 18px;width:auto;box-shadow:0 6px 0 var(--gd)}
+.pr{text-align:center;margin:6px 0 26px}.pr .por{font-family:Poppins;font-weight:900;font-size:clamp(46px,8vw,62px);color:var(--g);line-height:1}.pr .por small{font-size:22px}
+</style>
+</head>
+<body>
+<div class="bar">⚠️ ÚLTIMA CHANCE antes de finalizar o seu pedido <b>oferta única</b></div>
+<div class="wrap">
+<div class="steps"><span class="ok">✔ 1. Slides garantidos</span><span class="now">● 2. Última oferta</span><span>3. Acesso liberado</span></div>
+<section class="hero" style="padding-bottom:20px">
+<div class="kick">💡 ENTENDEMOS, 120 PLANOS PODE SER MAIS DO QUE VOCÊ PRECISA</div>
+<h1>Que tal levar só os planos <em>da série que você leciona</em>?</h1>
+<p class="lead">São os mesmos planos completos, só que de uma série: <b>40 planos prontos</b> com objetivos, BNCC, roteiro de 50 minutos, atividade prática, exercícios e tarefa de casa, ligados aos seus slides.</p>
+<div class="pr"><div class="por"><small>R$</small> 19<small>,00</small></div><div style="color:var(--mut);font-weight:700">por série · pagamento único · acesso imediato</div></div>
+</section>
+<h2 class="pop" style="text-align:center;font-size:clamp(22px,3.4vw,32px);margin-bottom:6px">Escolha a sua série:</h2>
+<div class="pick">
+<div class="serie"><div class="hd" style="background:linear-gradient(120deg,#0E7C86,#0A5961)"><b>1º ano</b><span>40 planos · Mecânica</span></div>
+<ul><li>⚡ Cinemática: MRU, MRUV e queda livre</li><li>🎯 Lançamentos e movimento circular</li><li>🚀 Leis de Newton e aplicações</li><li>🎢 Trabalho, energia e impulso</li><li>🌍 Gravitação e hidrostática</li></ul>
+<a class="cta" id="b1" href="#">QUERO OS PLANOS DO 1º ANO</a></div>
+<div class="serie"><div class="hd" style="background:linear-gradient(120deg,#EA6A12,#C2410C)"><b>2º ano</b><span>40 planos · Térmica, Óptica e Ondas</span></div>
+<ul><li>🌡️ Termometria, dilatação e calorimetria</li><li>🔥 Propagação do calor e gases</li><li>⚙️ Termodinâmica e máquinas térmicas</li><li>🔦 Óptica, espelhos e lentes</li><li>🌊 Ondulatória e acústica</li></ul>
+<a class="cta" id="b2" href="#">QUERO OS PLANOS DO 2º ANO</a></div>
+<div class="serie"><div class="hd" style="background:linear-gradient(120deg,#5B3FD1,#3B2A99)"><b>3º ano</b><span>40 planos · Eletricidade e Moderna</span></div>
+<ul><li>⚡ Eletrostática, campo e potencial</li><li>🔌 Corrente, Lei de Ohm e circuitos</li><li>💡 Potência e consumo de energia</li><li>🧲 Magnetismo e eletromagnetismo</li><li>⚛️ Física Moderna e Nuclear</li></ul>
+<a class="cta" id="b3" href="#">QUERO OS PLANOS DO 3º ANO</a></div>
+</div>
+<section class="sec" style="padding-top:40px"><div class="look">
+<img src="/planos-img/plano-1ano.webp" alt="Exemplo de plano de aula" loading="eager">
+<ol>
+<li><span><b>Calendário da série</b> com os 40 planos nos 4 bimestres.</span></li>
+<li><span><b>Objetivos e BNCC</b> prontos para a coordenação.</span></li>
+<li><span><b>Roteiro de 50 minutos</b> com os slides indicados.</span></li>
+<li><span><b>Atividade prática, exercícios e tarefa</b> com respostas.</span></li>
+<li><span><b>Revisão e avaliação</b> no fim de cada bimestre.</span></li>
+</ol></div></section>
+<div class="guar" style="margin-bottom:26px"><div class="seal">7<small>DIAS</small></div><div><h3 class="pop" style="margin-bottom:4px">Garantia de 7 dias</h3><p style="color:var(--mut)">Se não gostar, é só pedir o reembolso em até 7 dias.</p></div></div>
+<a class="no" href="#" id="nao" style="margin-bottom:40px">Não, obrigado. Quero finalizar meu pedido sem os planos.</a>
+</div>
+<footer>Física na Prática · Planos de Aula 2027</footer>
+<script>
+// Links da Cakto: troque "#" pelos links do downsell de cada série
+document.getElementById('b1').href = '#';
+document.getElementById('b2').href = '#';
+document.getElementById('b3').href = '#';
+document.getElementById('nao').href = '#';
+</script>
+</body>
+</html>
